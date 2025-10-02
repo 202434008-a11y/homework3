@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Mahasiswa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header id="main-header">
+    <h1>Profil Mahasiswa</h1>
+    <nav>
+      <a href="#tentang saya" class="nav-link">Tentang Saya</a>
+      <a href="#kutipan " class="nav-link">Kutipan</a>
+      <a href="#keahlian" class="nav-link">Keahlian</a>
+      <a href="#kontak" class="nav-link">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>Tentang Saya</h2>
+      <img src="foto saya.jpg" alt="Foto Saya" class="profile-pic">
+      <p class="about-text">Halo, nama saya <strong>Novilsi Disni</strong>. Saya adalah seorang mahasiswa yang senang mempelajari <em>pengembangan web</em> dan teknologi baru.</p>
+    </section>
+
+    <section id="quote">
+      <h2>Kutipan Favorit Saya</h2>
+      <p id="my-quote">"jangan biarkan suara orang lain menenggelamkan suara hatimu"</p>
+    </section>
+
+    <section id="skills">
+      <h2>Keahlian Saya</h2>
+      <ul class="skills-list">
+        <li>bermain gitar</li>
+        <li>menyanyi</li>
+        <li>memasak</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Hubungi Saya</h2>
+      <form action="#" method="post">
+        <label for="name">Nama:</label>
+        <input type="text" id="name" name="name" placeholder="Nama Anda" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="email@namakamu.com" required>
+
+        <label for="message">Pesan:</label>
+        <textarea id="message" name="message" rows="4" placeholder="Tulis pesan Anda..."></textarea>
+
+        <input type="submit" value="Kirim">
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>@novilsi</p>
+  </footer>
+
+</body>
+</html>

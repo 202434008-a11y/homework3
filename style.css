@@ -1,0 +1,79 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f9f9f9;
+}
+#main-header {
+  background: darkblue;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+.nav-link {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+}
+.nav-link:hover {
+  text-decoration: underline;
+}
+.nav-link:active {
+  color: yellow;
+}
+
+.profile-pic {
+  border-radius: 200%;
+  margin-top: 50px;
+  border: 3px solid #333;
+  width: 100px;
+}
+
+.about-text {
+  color: #333;
+  line-height: 1.6;
+}
+#my-quote {
+  font-style: italic;
+  color: darkgreen;
+  border-left: 4px solid darkgreen;
+  padding-left: 10px;
+}
+
+.skills-list {
+  list-style-type: square;
+  padding-left: 20px;
+}
+.skills-list li:first-child {
+  color: rgb(1, 2, 1);
+  font-weight: bold;
+}
+.skills-list li:last-child {
+  color: rgb(2, 1, 1);
+  font-style: italic;
+}
+
+form label {
+  display: block;
+  margin-top: 10px;
+}
+form input, form textarea {
+  width: 100%;
+  max-width: 400px;
+  padding: 8px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+form input:focus, form textarea:focus {
+  border: 2px solid rgb(7, 7, 20);
+  outline: none;
+}
+footer {
+  background: #ffffff;
+  color: #0a0202;
+  text-align: center;
+  padding: 12px;
+  margin-top: 20px;
+}
